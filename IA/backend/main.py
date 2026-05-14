@@ -13,7 +13,7 @@ VISION_MODEL = "meta-llama/llama-4-scout-17b-16e-instruct"
 # Modelo de Texto para conversação
 TEXT_MODEL = "llama-3.3-70b-versatile"
 # Chave de API Groq
-API_KEY = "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"
+API_KEY = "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"
 # ==========================================
 
 app = FastAPI()

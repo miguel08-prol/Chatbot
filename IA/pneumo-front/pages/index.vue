@@ -325,7 +325,7 @@
       <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-16 relative z-10">
         <div class="flex-1 relative flex justify-center order-2 md:order-1">
           <div class="w-64 h-64 md:w-96 md:h-96 bg-white dark:bg-slate-800 rounded-[3rem] border-8 border-white/50 dark:border-slate-700/50 shadow-2xl shadow-indigo-500/20 flex items-center justify-center overflow-hidden animate-float">
-            <img src="../public/mascoteimg/mascote.svg" alt="Dr. Brisa Mascote" class="w-full h-full object-cover" onerror="this.src='https://api.dicebear.com/7.x/bottts/svg?seed=Brisa&backgroundColor=e0e7ff'" />
+            <img src="../public/mascoteimg/koala.png" alt="Dr. Brisa Mascote" class="w-full h-full object-cover" onerror="this.src='https://api.dicebear.com/7.x/bottts/svg?seed=Brisa&backgroundColor=e0e7ff'" />
           </div>
         </div>
 
